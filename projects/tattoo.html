@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Tattoo Artist: moderne website voor een tattoo artist, gebouwd door Milan." />
+  <title>Tattoo Artist | Milan Web Development</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/project.css" />
+</head>
+<body>
+
+  <header class="navbar is-scrolled" id="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="../index.html" class="navbar__logo" aria-label="Milan, home">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">Milan</span>
+      </a>
+      <nav class="navbar__nav" aria-label="Hoofdnavigatie">
+        <ul class="nav-list" role="list">
+          <li><a href="../index.html#werk" class="nav-link">Werk</a></li>
+          <li><a href="../index.html#diensten" class="nav-link">Diensten</a></li>
+          <li><a href="../index.html#over" class="nav-link">Over mij</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <a href="../index.html#contact" class="btn btn--accent btn--sm">Bespreek je website</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="project-detail">
+
+    <section class="project-hero">
+      <div class="container">
+        <a href="../index.html#werk" class="back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Terug naar werk
+        </a>
+
+        <div class="project-hero__meta">
+          <span class="project-tag">Nieuw</span>
+          <span class="project-type">Tattoo Artist</span>
+        </div>
+        <h1 class="project-hero__title">Tattoo Artist</h1>
+        <p class="project-hero__desc">Moderne website voor een tattoo artist met een donker, sfeervol design dat het werk centraal zet en bezoekers uitnodigt een afspraak te boeken.</p>
+
+        <div class="project-hero__image">
+          <img
+            src="../assets/images/home-tattoo.webp"
+            alt="Screenshot van de tattoo artist website homepage"
+           
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="project-info">
+      <div class="container project-info__inner">
+        <div class="project-details">
+          <div class="project-detail-item">
+            <span class="detail-label">Type</span>
+            <span class="detail-value">Nieuwe website</span>
+          </div>
+          <div class="project-detail-item">
+            <span class="detail-label">Sector</span>
+            <span class="detail-value">Tattoo / Body art</span>
+          </div>
+          <div class="project-detail-item">
+            <span class="detail-label">Technologie</span>
+            <span class="detail-value">HTML · CSS</span>
+          </div>
+          <div class="project-detail-item">
+            <span class="detail-label">Status</span>
+            <span class="detail-value">Afgerond</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <h2>Het project</h2>
+          <p>Een tattoo artist had nood aan een website die zijn stijl en vakmanschap direct communiceert. Het design moest donker en sfeervol zijn, passend bij de wereld van tatoeages, maar tegelijk professioneel en overzichtelijk blijven.</p>
+
+          <h2>Wat is er gedaan</h2>
+          <ul>
+            <li>Sfeervol donker design dat past bij de brand identity</li>
+            <li>Galerij die het werk van de artist in de spotlight zet</li>
+            <li>Duidelijke afsprakenpagina voor nieuwe klanten</li>
+            <li>Overzicht van stijlen en specialisaties</li>
+            <li>Volledig responsive op smartphone en desktop</li>
+          </ul>
+
+          <h2>Resultaat</h2>
+          <p>Een website die de eigenheid van de tattoo artist weerspiegelt en nieuwe klanten overtuigt nog voor ze de studio binnenstappen.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-nav-strip">
+      <div class="container">
+        <a href="../index.html#contact" class="btn btn--accent btn--lg">Wil je ook een nieuwe website?</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer project-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="year"></span> Milan | Web Development</p>
+        <a href="mailto:contact.milanweb@gmail.com" class="footer-email-link">contact.milanweb@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="../js/main.js"></script>
+</body>
+</html>

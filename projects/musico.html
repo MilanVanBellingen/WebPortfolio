@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Musico: moderne website voor een muziekplatform, gebouwd door Milan." />
+  <title>Musico | Milan Web Development</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+  <link rel="stylesheet" href="../css/style.css" />
+  <link rel="stylesheet" href="../css/project.css" />
+</head>
+<body>
+
+  <header class="navbar is-scrolled" id="navbar" role="banner">
+    <div class="container navbar__inner">
+      <a href="../index.html" class="navbar__logo" aria-label="Milan, home">
+        <span class="logo-mark">M</span>
+        <span class="logo-text">Milan</span>
+      </a>
+      <nav class="navbar__nav" aria-label="Hoofdnavigatie">
+        <ul class="nav-list" role="list">
+          <li><a href="../index.html#werk" class="nav-link">Werk</a></li>
+          <li><a href="../index.html#diensten" class="nav-link">Diensten</a></li>
+          <li><a href="../index.html#over" class="nav-link">Over mij</a></li>
+          <li><a href="../index.html#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="navbar__actions">
+        <a href="../index.html#contact" class="btn btn--accent btn--sm">Bespreek je website</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="project-detail">
+
+    <section class="project-hero">
+      <div class="container">
+        <a href="../index.html#werk" class="back-link">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          Terug naar werk
+        </a>
+
+        <div class="project-hero__meta">
+          <span class="project-tag">Nieuw</span>
+          <span class="project-type">Muziekplatform</span>
+        </div>
+        <h1 class="project-hero__title">Musico</h1>
+        <p class="project-hero__desc">Een moderne website voor een muziekplatform met een strak, professioneel design dat de brand identity volledig ondersteunt.</p>
+
+        <div class="project-hero__image">
+          <img
+            src="../assets/images/home-light.webp"
+            alt="Screenshot van de Musico homepage"
+           
+          />
+        </div>
+      </div>
+    </section>
+
+    <section class="project-info">
+      <div class="container project-info__inner">
+        <div class="project-details">
+          <div class="project-detail-item">
+            <span class="detail-label">Type</span>
+            <span class="detail-value">Nieuwe website</span>
+          </div>
+          <div class="project-detail-item">
+            <span class="detail-label">Sector</span>
+            <span class="detail-value">Muziek / Entertainment</span>
+          </div>
+          <div class="project-detail-item">
+            <span class="detail-label">Technologie</span>
+            <span class="detail-value">TypeScript · React · Tailwind CSS</span>
+          </div>
+          <div class="project-detail-item">
+            <span class="detail-label">Status</span>
+            <span class="detail-value">Afgerond</span>
+          </div>
+        </div>
+
+        <div class="project-body">
+          <h2>Het project</h2>
+          <p>Musico is een muziekplatform dat een sterke, herkenbare online aanwezigheid nodig had. Het design moest de energie en creativiteit van muziek uitstralen, terwijl de website tegelijk snel en gebruiksvriendelijk blijft.</p>
+
+          <h2>Wat is er gedaan</h2>
+          <ul>
+            <li>Volledig nieuw design op basis van de brand identity</li>
+            <li>Strakke, moderne homepage die direct de sfeer neerzet</li>
+            <li>Duidelijke navigatie en call-to-actions</li>
+            <li>Volledig responsive op alle schermformaten</li>
+            <li>Geoptimaliseerd voor snelle laadtijden</li>
+          </ul>
+
+          <h2>Resultaat</h2>
+          <p>Een professionele website die de identiteit van Musico versterkt en bezoekers meteen laat zien waar het platform voor staat.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="project-nav-strip">
+      <div class="container">
+        <a href="../index.html#contact" class="btn btn--accent btn--lg">Wil je ook een nieuwe website?</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer project-footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="year"></span> Milan | Web Development</p>
+        <a href="mailto:contact.milanweb@gmail.com" class="footer-email-link">contact.milanweb@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  <script src="../js/main.js"></script>
+</body>
+</html>
